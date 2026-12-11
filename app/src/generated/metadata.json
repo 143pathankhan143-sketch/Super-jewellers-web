@@ -1,0 +1,1097 @@
+{
+  "about.html": {
+    "title": "About Us — Super Jewellers Latur",
+    "metadata": [
+      {
+        "tag": "meta",
+        "charset": "utf-8"
+      },
+      {
+        "tag": "meta",
+        "name": "viewport",
+        "content": "width=device-width,initial-scale=1"
+      },
+      {
+        "tag": "meta",
+        "name": "theme-color",
+        "content": "#090907"
+      },
+      {
+        "tag": "link",
+        "rel": "canonical",
+        "href": "https://143pathankhan143-sketch.github.io/Super-jewellers-web/about.html"
+      },
+      {
+        "tag": "meta",
+        "name": "robots",
+        "content": "index,follow"
+      },
+      {
+        "tag": "meta",
+        "name": "description",
+        "content": "Super Jewellers, Latur — certified 22K BIS hallmarked gold, 925 silver, diamond and special jewellery collections, custom orders and transparent pricing."
+      },
+      {
+        "tag": "meta",
+        "property": "og:title",
+        "content": "About Us — Super Jewellers Latur"
+      },
+      {
+        "tag": "meta",
+        "property": "og:description",
+        "content": "Certified 22K BIS hallmarked gold, 925 silver, diamond and special collections at Super Jewellers Latur."
+      },
+      {
+        "tag": "meta",
+        "property": "og:image",
+        "content": "https://143pathankhan143-sketch.github.io/Super-jewellers-web/assets/royal-hero.jpg"
+      },
+      {
+        "tag": "link",
+        "rel": "icon",
+        "href": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090907'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23c9a227' text-anchor='middle'%3ESJ%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "tag": "link",
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "tag": "link",
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": null
+      },
+      {
+        "tag": "link",
+        "href": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "tag": "link",
+        "rel": "stylesheet",
+        "href": "css/style.css"
+      }
+    ]
+  },
+  "appointment.html": {
+    "title": "Book a Store Visit — Super Jewellers Latur",
+    "metadata": [
+      {
+        "tag": "meta",
+        "charset": "utf-8"
+      },
+      {
+        "tag": "meta",
+        "name": "viewport",
+        "content": "width=device-width,initial-scale=1"
+      },
+      {
+        "tag": "meta",
+        "name": "theme-color",
+        "content": "#090907"
+      },
+      {
+        "tag": "link",
+        "rel": "canonical",
+        "href": "https://143pathankhan143-sketch.github.io/Super-jewellers-web/appointment.html"
+      },
+      {
+        "tag": "meta",
+        "name": "robots",
+        "content": "index,follow"
+      },
+      {
+        "tag": "meta",
+        "name": "description",
+        "content": "Book a showroom visit at Super Jewellers Latur. Pick a date and time slot inside business hours — Monday to Saturday 11:00 AM–8:30 PM, Sunday 11:00 AM–6:00 PM. Confirmed by the store on WhatsApp."
+      },
+      {
+        "tag": "meta",
+        "property": "og:title",
+        "content": "Book a Store Visit — Super Jewellers Latur"
+      },
+      {
+        "tag": "meta",
+        "property": "og:description",
+        "content": "Book a showroom visit at Super Jewellers Latur — slots inside business hours, confirmed by the store."
+      },
+      {
+        "tag": "meta",
+        "property": "og:image",
+        "content": "https://143pathankhan143-sketch.github.io/Super-jewellers-web/assets/royal-hero.jpg"
+      },
+      {
+        "tag": "link",
+        "rel": "icon",
+        "href": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090907'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23c9a227' text-anchor='middle'%3ESJ%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "tag": "link",
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "tag": "link",
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": null
+      },
+      {
+        "tag": "link",
+        "href": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "tag": "link",
+        "rel": "stylesheet",
+        "href": "css/style.css"
+      }
+    ]
+  },
+  "cancellation-policy.html": {
+    "title": "Cancellation Policy — Super Jewellers Latur",
+    "metadata": [
+      {
+        "tag": "meta",
+        "charset": "utf-8"
+      },
+      {
+        "tag": "meta",
+        "name": "viewport",
+        "content": "width=device-width,initial-scale=1"
+      },
+      {
+        "tag": "meta",
+        "name": "theme-color",
+        "content": "#090907"
+      },
+      {
+        "tag": "link",
+        "rel": "canonical",
+        "href": "https://143pathankhan143-sketch.github.io/Super-jewellers-web/cancellation-policy.html"
+      },
+      {
+        "tag": "meta",
+        "name": "robots",
+        "content": "index,follow"
+      },
+      {
+        "tag": "meta",
+        "name": "description",
+        "content": "Cancellation policy of Super Jewellers Latur — how to cancel or reschedule a reservation or appointment, and what happens to held pieces."
+      },
+      {
+        "tag": "meta",
+        "property": "og:title",
+        "content": "Cancellation Policy — Super Jewellers Latur"
+      },
+      {
+        "tag": "meta",
+        "property": "og:description",
+        "content": "How to cancel or reschedule a reservation or appointment at Super Jewellers Latur."
+      },
+      {
+        "tag": "meta",
+        "property": "og:image",
+        "content": "https://143pathankhan143-sketch.github.io/Super-jewellers-web/assets/royal-gold.jpg"
+      },
+      {
+        "tag": "link",
+        "rel": "icon",
+        "href": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090907'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23c9a227' text-anchor='middle'%3ESJ%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "tag": "link",
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "tag": "link",
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": null
+      },
+      {
+        "tag": "link",
+        "href": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "tag": "link",
+        "rel": "stylesheet",
+        "href": "css/style.css"
+      }
+    ]
+  },
+  "care.html": {
+    "title": "Jewellery Care — Super Jewellers Latur",
+    "metadata": [
+      {
+        "tag": "meta",
+        "charset": "utf-8"
+      },
+      {
+        "tag": "meta",
+        "name": "viewport",
+        "content": "width=device-width,initial-scale=1"
+      },
+      {
+        "tag": "meta",
+        "name": "theme-color",
+        "content": "#090907"
+      },
+      {
+        "tag": "link",
+        "rel": "canonical",
+        "href": "https://143pathankhan143-sketch.github.io/Super-jewellers-web/care.html"
+      },
+      {
+        "tag": "meta",
+        "name": "robots",
+        "content": "index,follow"
+      },
+      {
+        "tag": "meta",
+        "name": "description",
+        "content": "How to care for gold, diamond and 925 silver jewellery from Super Jewellers Latur — storage, cleaning and everyday habits that keep pieces shining."
+      },
+      {
+        "tag": "meta",
+        "property": "og:title",
+        "content": "Jewellery Care — Super Jewellers Latur"
+      },
+      {
+        "tag": "meta",
+        "property": "og:description",
+        "content": "Storage, cleaning and everyday care tips for gold, diamond and 925 silver jewellery."
+      },
+      {
+        "tag": "meta",
+        "property": "og:image",
+        "content": "https://143pathankhan143-sketch.github.io/Super-jewellers-web/assets/royal-diamond.jpg"
+      },
+      {
+        "tag": "link",
+        "rel": "icon",
+        "href": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090907'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23c9a227' text-anchor='middle'%3ESJ%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "tag": "link",
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "tag": "link",
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": null
+      },
+      {
+        "tag": "link",
+        "href": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "tag": "link",
+        "rel": "stylesheet",
+        "href": "css/style.css"
+      }
+    ]
+  },
+  "catalog.html": {
+    "title": "Jewellery Catalogue — Super Jewellers Latur",
+    "metadata": [
+      {
+        "tag": "meta",
+        "charset": "utf-8"
+      },
+      {
+        "tag": "meta",
+        "name": "viewport",
+        "content": "width=device-width,initial-scale=1"
+      },
+      {
+        "tag": "meta",
+        "name": "theme-color",
+        "content": "#090907"
+      },
+      {
+        "tag": "link",
+        "rel": "canonical",
+        "href": "https://143pathankhan143-sketch.github.io/Super-jewellers-web/catalog.html"
+      },
+      {
+        "tag": "meta",
+        "name": "robots",
+        "content": "index,follow,max-image-preview:large"
+      },
+      {
+        "tag": "meta",
+        "name": "description",
+        "content": "Browse gold, diamond, silver and bridal jewellery at Super Jewellers Latur. Filter by category and type, search by name or product code, then reserve a piece for an in-store viewing."
+      },
+      {
+        "tag": "meta",
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "tag": "meta",
+        "property": "og:title",
+        "content": "Jewellery Catalogue — Super Jewellers Latur"
+      },
+      {
+        "tag": "meta",
+        "property": "og:description",
+        "content": "Browse gold, diamond, silver and bridal jewellery at Super Jewellers Latur. Reserve a piece for an in-store viewing."
+      },
+      {
+        "tag": "meta",
+        "property": "og:image",
+        "content": "https://143pathankhan143-sketch.github.io/Super-jewellers-web/assets/royal-gold.jpg"
+      },
+      {
+        "tag": "link",
+        "rel": "icon",
+        "href": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090907'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23c9a227' text-anchor='middle'%3ESJ%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "tag": "link",
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "tag": "link",
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": null
+      },
+      {
+        "tag": "link",
+        "href": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "tag": "link",
+        "rel": "stylesheet",
+        "href": "css/style.css"
+      }
+    ]
+  },
+  "contact.html": {
+    "title": "Contact &amp; Directions — Super Jewellers Latur",
+    "metadata": [
+      {
+        "tag": "meta",
+        "charset": "utf-8"
+      },
+      {
+        "tag": "meta",
+        "name": "viewport",
+        "content": "width=device-width,initial-scale=1"
+      },
+      {
+        "tag": "meta",
+        "name": "theme-color",
+        "content": "#090907"
+      },
+      {
+        "tag": "link",
+        "rel": "canonical",
+        "href": "https://143pathankhan143-sketch.github.io/Super-jewellers-web/contact.html"
+      },
+      {
+        "tag": "meta",
+        "name": "robots",
+        "content": "index,follow"
+      },
+      {
+        "tag": "meta",
+        "name": "description",
+        "content": "Contact Super Jewellers, Latur — full store address, click-to-call phone, WhatsApp, Google Maps directions, opening hours and Instagram. Shop 04, Bhande Galli, Subhash Chowk, Latur 413512."
+      },
+      {
+        "tag": "meta",
+        "property": "og:title",
+        "content": "Contact & Directions — Super Jewellers Latur"
+      },
+      {
+        "tag": "meta",
+        "property": "og:description",
+        "content": "Store address, phone, WhatsApp, maps and opening hours for Super Jewellers Latur."
+      },
+      {
+        "tag": "meta",
+        "property": "og:image",
+        "content": "https://143pathankhan143-sketch.github.io/Super-jewellers-web/assets/royal-silver.jpg"
+      },
+      {
+        "tag": "link",
+        "rel": "icon",
+        "href": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090907'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23c9a227' text-anchor='middle'%3ESJ%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "tag": "link",
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "tag": "link",
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": null
+      },
+      {
+        "tag": "link",
+        "href": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "tag": "link",
+        "rel": "stylesheet",
+        "href": "css/style.css"
+      }
+    ]
+  },
+  "custom.html": {
+    "title": "Custom Jewellery Enquiry — Super Jewellers Latur",
+    "metadata": [
+      {
+        "tag": "meta",
+        "charset": "utf-8"
+      },
+      {
+        "tag": "meta",
+        "name": "viewport",
+        "content": "width=device-width,initial-scale=1"
+      },
+      {
+        "tag": "meta",
+        "name": "theme-color",
+        "content": "#090907"
+      },
+      {
+        "tag": "link",
+        "rel": "canonical",
+        "href": "https://143pathankhan143-sketch.github.io/Super-jewellers-web/custom.html"
+      },
+      {
+        "tag": "meta",
+        "name": "robots",
+        "content": "index,follow"
+      },
+      {
+        "tag": "meta",
+        "name": "description",
+        "content": "Request a custom jewellery piece at Super Jewellers Latur — gold, diamond or 925 silver. Share your design idea, material and budget; our team replies on WhatsApp."
+      },
+      {
+        "tag": "meta",
+        "property": "og:title",
+        "content": "Custom Jewellery Enquiry — Super Jewellers Latur"
+      },
+      {
+        "tag": "meta",
+        "property": "og:description",
+        "content": "Custom gold, diamond and 925 silver jewellery made to your design at Super Jewellers Latur."
+      },
+      {
+        "tag": "meta",
+        "property": "og:image",
+        "content": "https://143pathankhan143-sketch.github.io/Super-jewellers-web/assets/royal-gold.jpg"
+      },
+      {
+        "tag": "link",
+        "rel": "icon",
+        "href": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090907'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23c9a227' text-anchor='middle'%3ESJ%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "tag": "link",
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "tag": "link",
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": null
+      },
+      {
+        "tag": "link",
+        "href": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "tag": "link",
+        "rel": "stylesheet",
+        "href": "css/style.css"
+      }
+    ]
+  },
+  "faq.html": {
+    "title": "FAQ — Super Jewellers Latur",
+    "metadata": [
+      {
+        "tag": "meta",
+        "charset": "utf-8"
+      },
+      {
+        "tag": "meta",
+        "name": "viewport",
+        "content": "width=device-width,initial-scale=1"
+      },
+      {
+        "tag": "meta",
+        "name": "theme-color",
+        "content": "#090907"
+      },
+      {
+        "tag": "link",
+        "rel": "canonical",
+        "href": "https://143pathankhan143-sketch.github.io/Super-jewellers-web/faq.html"
+      },
+      {
+        "tag": "meta",
+        "name": "robots",
+        "content": "index,follow"
+      },
+      {
+        "tag": "meta",
+        "name": "description",
+        "content": "Frequently asked questions about Super Jewellers Latur — gold hallmarking, reservations, appointments, custom orders, pricing and payments."
+      },
+      {
+        "tag": "meta",
+        "property": "og:title",
+        "content": "FAQ — Super Jewellers Latur"
+      },
+      {
+        "tag": "meta",
+        "property": "og:description",
+        "content": "Answers about hallmarking, reservations, appointments, custom orders and payments at Super Jewellers Latur."
+      },
+      {
+        "tag": "meta",
+        "property": "og:image",
+        "content": "https://143pathankhan143-sketch.github.io/Super-jewellers-web/assets/royal-hero.jpg"
+      },
+      {
+        "tag": "link",
+        "rel": "icon",
+        "href": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090907'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23c9a227' text-anchor='middle'%3ESJ%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "tag": "link",
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "tag": "link",
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": null
+      },
+      {
+        "tag": "link",
+        "href": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "tag": "link",
+        "rel": "stylesheet",
+        "href": "css/style.css"
+      }
+    ]
+  },
+  "index.html": {
+    "title": "Super Jewellers Latur — Gold, Silver &amp; 925 Silver Jewellery",
+    "metadata": [
+      {
+        "tag": "meta",
+        "charset": "utf-8"
+      },
+      {
+        "tag": "meta",
+        "name": "viewport",
+        "content": "width=device-width,initial-scale=1"
+      },
+      {
+        "tag": "meta",
+        "name": "theme-color",
+        "content": "#090907"
+      },
+      {
+        "tag": "meta",
+        "name": "google-site-verification",
+        "content": "QkoCDLATqQkZ_R9NmDRXtRuyRREBkZ2CNX7UDDZ78dw"
+      },
+      {
+        "tag": "meta",
+        "name": "description",
+        "content": "Super Jewellers Latur offers certified 22K and 24K gold, silver jewellery, modern designs and traditional craftsmanship. Reserve pieces for an in-store viewing or book a showroom appointment."
+      },
+      {
+        "tag": "link",
+        "rel": "canonical",
+        "href": "https://143pathankhan143-sketch.github.io/Super-jewellers-web/"
+      },
+      {
+        "tag": "meta",
+        "name": "robots",
+        "content": "index,follow,max-image-preview:large"
+      },
+      {
+        "tag": "meta",
+        "name": "author",
+        "content": "Super Jewellers Latur"
+      },
+      {
+        "tag": "meta",
+        "name": "geo.region",
+        "content": "IN-MH"
+      },
+      {
+        "tag": "meta",
+        "name": "geo.placename",
+        "content": "Latur, Maharashtra"
+      },
+      {
+        "tag": "meta",
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "tag": "meta",
+        "property": "og:site_name",
+        "content": "Super Jewellers Latur"
+      },
+      {
+        "tag": "meta",
+        "property": "og:title",
+        "content": "Super Jewellers Latur — Certified 22K & 24K Gold, Silver & 925 Silver Jewellery"
+      },
+      {
+        "tag": "meta",
+        "property": "og:description",
+        "content": "Explore gold, diamond and silver jewellery at Super Jewellers, Latur. Reserve a piece for in-store viewing or book a showroom appointment."
+      },
+      {
+        "tag": "meta",
+        "property": "og:url",
+        "content": "https://143pathankhan143-sketch.github.io/Super-jewellers-web/"
+      },
+      {
+        "tag": "meta",
+        "property": "og:image",
+        "content": "https://143pathankhan143-sketch.github.io/Super-jewellers-web/assets/royal-hero.jpg"
+      },
+      {
+        "tag": "meta",
+        "property": "og:image:alt",
+        "content": "Indian bride adorned in heirloom gold jewellery by Super Jewellers Latur"
+      },
+      {
+        "tag": "meta",
+        "property": "og:locale",
+        "content": "en_IN"
+      },
+      {
+        "tag": "meta",
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "tag": "meta",
+        "name": "twitter:title",
+        "content": "Super Jewellers Latur — Gold, Silver & 925 Silver Jewellery"
+      },
+      {
+        "tag": "meta",
+        "name": "twitter:description",
+        "content": "Certified 22K and 24K gold, diamond and 925 silver jewellery in Latur, Maharashtra."
+      },
+      {
+        "tag": "meta",
+        "name": "twitter:image",
+        "content": "https://143pathankhan143-sketch.github.io/Super-jewellers-web/assets/royal-hero.jpg"
+      },
+      {
+        "tag": "link",
+        "rel": "icon",
+        "href": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090907'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23c9a227' text-anchor='middle'%3ESJ%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "tag": "link",
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "tag": "link",
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": null
+      },
+      {
+        "tag": "link",
+        "href": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "tag": "link",
+        "rel": "stylesheet",
+        "href": "css/style.css"
+      }
+    ]
+  },
+  "privacy.html": {
+    "title": "Privacy Policy — Super Jewellers Latur",
+    "metadata": [
+      {
+        "tag": "meta",
+        "charset": "utf-8"
+      },
+      {
+        "tag": "meta",
+        "name": "viewport",
+        "content": "width=device-width,initial-scale=1"
+      },
+      {
+        "tag": "meta",
+        "name": "theme-color",
+        "content": "#090907"
+      },
+      {
+        "tag": "link",
+        "rel": "canonical",
+        "href": "https://143pathankhan143-sketch.github.io/Super-jewellers-web/privacy.html"
+      },
+      {
+        "tag": "meta",
+        "name": "robots",
+        "content": "index,follow"
+      },
+      {
+        "tag": "meta",
+        "name": "description",
+        "content": "Privacy policy of Super Jewellers Latur — how we collect, use and protect customer information on our website."
+      },
+      {
+        "tag": "link",
+        "rel": "icon",
+        "href": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090907'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23c9a227' text-anchor='middle'%3ESJ%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "tag": "link",
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "tag": "link",
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": null
+      },
+      {
+        "tag": "link",
+        "href": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "tag": "link",
+        "rel": "stylesheet",
+        "href": "css/style.css"
+      }
+    ]
+  },
+  "product.html": {
+    "title": "Product Details — Super Jewellers Latur",
+    "metadata": [
+      {
+        "tag": "meta",
+        "charset": "utf-8"
+      },
+      {
+        "tag": "meta",
+        "name": "viewport",
+        "content": "width=device-width,initial-scale=1"
+      },
+      {
+        "tag": "meta",
+        "name": "theme-color",
+        "content": "#090907"
+      },
+      {
+        "tag": "link",
+        "rel": "canonical",
+        "href": "https://143pathankhan143-sketch.github.io/Super-jewellers-web/product.html"
+      },
+      {
+        "tag": "meta",
+        "name": "robots",
+        "content": "index,follow,max-image-preview:large"
+      },
+      {
+        "tag": "meta",
+        "name": "description",
+        "content": "Product details for a piece from Super Jewellers Latur — photographs, purity, product code and availability. Reserve it for an in-store viewing or enquire on WhatsApp."
+      },
+      {
+        "tag": "meta",
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "tag": "meta",
+        "property": "og:title",
+        "content": "Product Details — Super Jewellers Latur"
+      },
+      {
+        "tag": "meta",
+        "property": "og:description",
+        "content": "Photographs, purity, product code and availability. Reserve for an in-store viewing or enquire on WhatsApp."
+      },
+      {
+        "tag": "meta",
+        "property": "og:image",
+        "content": "https://143pathankhan143-sketch.github.io/Super-jewellers-web/assets/royal-hero.jpg"
+      },
+      {
+        "tag": "link",
+        "rel": "icon",
+        "href": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090907'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23c9a227' text-anchor='middle'%3ESJ%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "tag": "link",
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "tag": "link",
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": null
+      },
+      {
+        "tag": "link",
+        "href": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "tag": "link",
+        "rel": "stylesheet",
+        "href": "css/style.css"
+      }
+    ]
+  },
+  "reservation-policy.html": {
+    "title": "Reservation Policy — Super Jewellers Latur",
+    "metadata": [
+      {
+        "tag": "meta",
+        "charset": "utf-8"
+      },
+      {
+        "tag": "meta",
+        "name": "viewport",
+        "content": "width=device-width,initial-scale=1"
+      },
+      {
+        "tag": "meta",
+        "name": "theme-color",
+        "content": "#090907"
+      },
+      {
+        "tag": "link",
+        "rel": "canonical",
+        "href": "https://143pathankhan143-sketch.github.io/Super-jewellers-web/reservation-policy.html"
+      },
+      {
+        "tag": "meta",
+        "name": "robots",
+        "content": "index,follow"
+      },
+      {
+        "tag": "meta",
+        "name": "description",
+        "content": "Reservation policy of Super Jewellers Latur — how online piece reservations work, approval, holding period and what happens on your visit."
+      },
+      {
+        "tag": "meta",
+        "property": "og:title",
+        "content": "Reservation Policy — Super Jewellers Latur"
+      },
+      {
+        "tag": "meta",
+        "property": "og:description",
+        "content": "How reservations work at Super Jewellers Latur — requests, approval, holding and in-store confirmation."
+      },
+      {
+        "tag": "meta",
+        "property": "og:image",
+        "content": "https://143pathankhan143-sketch.github.io/Super-jewellers-web/assets/royal-gold.jpg"
+      },
+      {
+        "tag": "link",
+        "rel": "icon",
+        "href": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090907'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23c9a227' text-anchor='middle'%3ESJ%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "tag": "link",
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "tag": "link",
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": null
+      },
+      {
+        "tag": "link",
+        "href": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "tag": "link",
+        "rel": "stylesheet",
+        "href": "css/style.css"
+      }
+    ]
+  },
+  "reserve.html": {
+    "title": "Reserve a Piece for Viewing — Super Jewellers Latur",
+    "metadata": [
+      {
+        "tag": "meta",
+        "charset": "utf-8"
+      },
+      {
+        "tag": "meta",
+        "name": "viewport",
+        "content": "width=device-width,initial-scale=1"
+      },
+      {
+        "tag": "meta",
+        "name": "theme-color",
+        "content": "#090907"
+      },
+      {
+        "tag": "link",
+        "rel": "canonical",
+        "href": "https://143pathankhan143-sketch.github.io/Super-jewellers-web/reserve.html"
+      },
+      {
+        "tag": "meta",
+        "name": "robots",
+        "content": "index,follow"
+      },
+      {
+        "tag": "meta",
+        "name": "description",
+        "content": "Reserve a piece of jewellery at Super Jewellers Latur for an in-store viewing. Choose the piece, your preferred visit date and time — the store confirms availability before your visit. This is not an online purchase."
+      },
+      {
+        "tag": "meta",
+        "property": "og:title",
+        "content": "Reserve a Piece for Viewing — Super Jewellers Latur"
+      },
+      {
+        "tag": "meta",
+        "property": "og:description",
+        "content": "Reserve jewellery for an in-store viewing at Super Jewellers Latur. Confirmed by the store — never an online purchase."
+      },
+      {
+        "tag": "meta",
+        "property": "og:image",
+        "content": "https://143pathankhan143-sketch.github.io/Super-jewellers-web/assets/royal-diamond.jpg"
+      },
+      {
+        "tag": "link",
+        "rel": "icon",
+        "href": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090907'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23c9a227' text-anchor='middle'%3ESJ%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "tag": "link",
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "tag": "link",
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": null
+      },
+      {
+        "tag": "link",
+        "href": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "tag": "link",
+        "rel": "stylesheet",
+        "href": "css/style.css"
+      }
+    ]
+  },
+  "terms.html": {
+    "title": "Terms &amp; Support — Super Jewellers Latur",
+    "metadata": [
+      {
+        "tag": "meta",
+        "charset": "utf-8"
+      },
+      {
+        "tag": "meta",
+        "name": "viewport",
+        "content": "width=device-width,initial-scale=1"
+      },
+      {
+        "tag": "meta",
+        "name": "theme-color",
+        "content": "#090907"
+      },
+      {
+        "tag": "link",
+        "rel": "canonical",
+        "href": "https://143pathankhan143-sketch.github.io/Super-jewellers-web/terms.html"
+      },
+      {
+        "tag": "meta",
+        "name": "robots",
+        "content": "index,follow"
+      },
+      {
+        "tag": "meta",
+        "name": "description",
+        "content": "Terms, exchange, buyback and support information for Super Jewellers Latur — gold, silver and diamond jewellery."
+      },
+      {
+        "tag": "link",
+        "rel": "icon",
+        "href": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090907'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23c9a227' text-anchor='middle'%3ESJ%3C/text%3E%3C/svg%3E"
+      },
+      {
+        "tag": "link",
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "tag": "link",
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": null
+      },
+      {
+        "tag": "link",
+        "href": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "tag": "link",
+        "rel": "stylesheet",
+        "href": "css/style.css"
+      }
+    ]
+  }
+}
