@@ -1,0 +1,20 @@
+{
+  "categories": [
+    "Gold",
+    "Silver",
+    "Diamond",
+    "Bridal",
+    "Special"
+  ],
+  "types": [
+    "Necklace",
+    "Bangles",
+    "Earrings",
+    "Rings",
+    "Chains",
+    "Pendants",
+    "Bracelets",
+    "Sets",
+    "Other"
+  ]
+}

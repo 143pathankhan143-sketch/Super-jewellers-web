@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.cache/
+.playwright/
+playwright-report/
+test-results/
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+
+# Recreated from preserved originals before every build
+app/public/

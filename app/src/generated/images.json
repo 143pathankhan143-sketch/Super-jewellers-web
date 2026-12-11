@@ -1,0 +1,107 @@
+{
+  "assets/campaign/bridal-editorial.jpg": {
+    "width": 1344,
+    "height": 1680,
+    "sources": [
+      {
+        "src": "assets/optimized/campaign-bridal-editorial-480.webp",
+        "width": 480,
+        "bytes": 66814
+      },
+      {
+        "src": "assets/optimized/campaign-bridal-editorial-960.webp",
+        "width": 960,
+        "bytes": 227800
+      },
+      {
+        "src": "assets/optimized/campaign-bridal-editorial-1344.webp",
+        "width": 1344,
+        "bytes": 390276
+      }
+    ]
+  },
+  "assets/royal-diamond.jpg": {
+    "width": 1122,
+    "height": 1402,
+    "sources": [
+      {
+        "src": "assets/optimized/royal-diamond-480.webp",
+        "width": 480,
+        "bytes": 18400
+      },
+      {
+        "src": "assets/optimized/royal-diamond-960.webp",
+        "width": 960,
+        "bytes": 91360
+      },
+      {
+        "src": "assets/optimized/royal-diamond-1122.webp",
+        "width": 1122,
+        "bytes": 125274
+      }
+    ]
+  },
+  "assets/royal-gold.jpg": {
+    "width": 1122,
+    "height": 1402,
+    "sources": [
+      {
+        "src": "assets/optimized/royal-gold-480.webp",
+        "width": 480,
+        "bytes": 24826
+      },
+      {
+        "src": "assets/optimized/royal-gold-960.webp",
+        "width": 960,
+        "bytes": 81506
+      },
+      {
+        "src": "assets/optimized/royal-gold-1122.webp",
+        "width": 1122,
+        "bytes": 108812
+      }
+    ]
+  },
+  "assets/royal-hero.jpg": {
+    "width": 1672,
+    "height": 941,
+    "sources": [
+      {
+        "src": "assets/optimized/royal-hero-480.webp",
+        "width": 480,
+        "bytes": 8670
+      },
+      {
+        "src": "assets/optimized/royal-hero-960.webp",
+        "width": 960,
+        "bytes": 29332
+      },
+      {
+        "src": "assets/optimized/royal-hero-1440.webp",
+        "width": 1440,
+        "bytes": 57454
+      }
+    ]
+  },
+  "assets/royal-silver.jpg": {
+    "width": 1122,
+    "height": 1402,
+    "sources": [
+      {
+        "src": "assets/optimized/royal-silver-480.webp",
+        "width": 480,
+        "bytes": 18838
+      },
+      {
+        "src": "assets/optimized/royal-silver-960.webp",
+        "width": 960,
+        "bytes": 57286
+      },
+      {
+        "src": "assets/optimized/royal-silver-1122.webp",
+        "width": 1122,
+        "bytes": 73466
+      }
+    ]
+  }
+}
