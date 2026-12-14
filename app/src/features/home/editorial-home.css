@@ -1388,3 +1388,173 @@
     animation: none !important;
   }
 }
+
+/* Approved AI campaign photography: always separate from genuine catalogue inventory. */
+.editorial-home .concept-artwork {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  background: #e9e4d8;
+  margin: 0;
+}
+.editorial-home .concept-artwork > img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+.editorial-home .concept-artwork > figcaption {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  right: 10px;
+  width: fit-content;
+  max-width: calc(100% - 20px);
+  padding: 5px 8px;
+  font:
+    400 9px/1.6 "SJ Editorial Sans",
+    Arial,
+    sans-serif;
+  letter-spacing: 0;
+  background: #f8f5eef5;
+  color: #123f35;
+  border: 1px solid #b4986460;
+}
+.editorial-home .eh-category:has(.concept-artwork) {
+  padding: 0;
+  justify-content: start;
+}
+.editorial-home .eh-category:has(.concept-artwork)::before {
+  display: none;
+}
+.editorial-home .eh-category:has(.concept-artwork) .eh-category-number {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 1;
+  background: #f8f5ee;
+  color: #123f35;
+  opacity: 1;
+  padding: 3px 8px;
+  border: 1px solid #b4986460;
+}
+.editorial-home .eh-category-art {
+  height: 235px;
+  width: 100%;
+  border-bottom: 1px solid #b4986460;
+}
+.editorial-home .eh-category-gold .eh-category-art {
+  height: auto;
+  flex: 1;
+  min-height: 430px;
+}
+.editorial-home .eh-category-gold .eh-category-art > img {
+  position: absolute;
+  inset: 0;
+}
+.editorial-home .eh-category-body {
+  padding: 23px;
+}
+.editorial-home .eh-category-body h3 {
+  font-size: clamp(26px, 2.3vw, 38px);
+  overflow-wrap: anywhere;
+}
+.editorial-home .eh-category-gold .eh-category-body h3 {
+  font-size: clamp(38px, 4vw, 58px);
+}
+.editorial-home .eh-category-body .eh-category-link {
+  gap: 12px;
+}
+.editorial-home .eh-custom-concept {
+  padding: 0;
+  min-height: 0;
+  background: none;
+}
+.editorial-home .eh-custom-concept > .concept-artwork {
+  width: 100%;
+  aspect-ratio: 4/5;
+}
+.editorial-home .concept-gallery {
+  margin-top: 45px;
+  padding-top: 35px;
+  border-top: 1px solid #b4986460;
+}
+.editorial-home .concept-gallery > h2 {
+  font-size: clamp(32px, 4vw, 49px);
+  margin: 15px 0;
+}
+.editorial-home .concept-gallery > .eh-guidance {
+  max-width: 780px;
+  font-size: 12px;
+  margin-bottom: 24px;
+}
+.editorial-home .concept-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+.editorial-home .concept-gallery-grid .concept-artwork {
+  aspect-ratio: 4/5;
+}
+.editorial-home .concept-gallery-grid h3 {
+  font-size: 26px;
+  margin-top: 15px;
+}
+.editorial-home .concept-gallery.is-compact .concept-gallery-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.editorial-home .concept-gallery.is-compact h3 {
+  font-size: 23px;
+}
+.editorial-home .concept-gallery.is-compact .eh-text-link {
+  font-size: 10px;
+}
+@media (max-width: 1000px) {
+  .editorial-home .eh-category-body {
+    padding: 20px;
+  }
+  .editorial-home .eh-category-art {
+    height: 210px;
+  }
+}
+@media (max-width: 760px) {
+  .editorial-home .eh-category-art {
+    height: 240px;
+  }
+  .editorial-home .eh-category-gold .eh-category-art {
+    min-height: 330px;
+    flex: auto;
+  }
+  .editorial-home .eh-category-body {
+    padding: 22px 18px;
+  }
+  .editorial-home .eh-category-grid .eh-category-rings,
+  .editorial-home .eh-category-grid .eh-category-earrings,
+  .editorial-home .eh-category-grid .eh-category-necklaces,
+  .editorial-home .eh-category-grid .eh-category-bangles {
+    grid-column: span 2 !important;
+  }
+  .editorial-home .eh-category-grid .eh-category-art {
+    height: auto;
+    aspect-ratio: 4/4.5;
+  }
+  .editorial-home .eh-category-gold .eh-category-art > img {
+    position: static;
+  }
+  .editorial-home .concept-gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .editorial-home .concept-gallery.is-compact .concept-gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .editorial-home .concept-gallery-grid .concept-artwork {
+    max-height: 470px;
+  }
+}
+@media (max-width: 360px) {
+  .editorial-home .eh-category-grid .eh-category {
+    grid-column: span 1 !important;
+  }
+}

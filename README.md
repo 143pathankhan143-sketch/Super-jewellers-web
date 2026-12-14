@@ -6,9 +6,9 @@ Owner-directed emerald/ivory editorial homepage preview for **Super Jewellers, L
 
 The owner asked to retain the current emerald/ivory/champagne colours and authorized completing all remaining pages. All 14 routes now share the editorial header/footer, EN / मराठी guidance, safe-area-aware mobile contact bar and locally hosted fonts. About/Contact are editorial, Catalogue/product/dialog are enquiry-led, forms are practical, and policies are readable light layouts. The prior homepage-only approval pause is superseded.
 
-The homepage uses selected, clearly labelled AI bridal artwork, asymmetric category enquiry panels and a separate conceptual 3D studio. No fake inventory is published. Product WhatsApp messages include name, code where present and the exact detail-page link. **Merging does not deploy:** production publishing remains manually gated.
+The homepage uses selected, clearly labelled AI bridal artwork and six additional AI jewellery concepts in asymmetric category enquiry panels and a separate conceptual 3D studio. No fake inventory is published. Product WhatsApp messages include name, code where present and the exact detail-page link. **Merging does not deploy:** production publishing remains manually gated.
 
-Current validation: **36 unit tests, 34 Chromium E2E tests, automated accessibility on all 14 routes at desktop/mobile widths, strict TypeScript, lint, build, preservation integrity and npm audit (zero vulnerabilities)** pass locally. Read [`MIGRATION_REPORT.md`](MIGRATION_REPORT.md) for accurate scope, provenance and release limitations.
+Current validation: **36 unit tests, 36 Chromium E2E tests, automated accessibility on all 14 routes at desktop/mobile widths, strict TypeScript, lint, build, preservation integrity and npm audit (zero vulnerabilities)** pass locally. Read [`MIGRATION_REPORT.md`](MIGRATION_REPORT.md) for accurate scope, provenance and release limitations.
 
 ## Stack
 
@@ -124,3 +124,7 @@ The updated Pages workflow validates source integrity, lint/Hook rules, unit tes
 After owner visual/content review, actual-device testing, all critical checks passing and merging to main, manually run the workflow on **main** with `deploy: true`. Only `dist` is uploaded, never the backup, ZIP, tests, source or local data. Keep GitHub Pages configured for GitHub Actions. No deployment was performed by the migration work.
 
 See [`MIGRATION_REPORT.md`](MIGRATION_REPORT.md) and [`docs/migration/STATUS.md`](docs/migration/STATUS.md) for completed phases, exact tested coverage and remaining review items.
+
+### AI jewellery imagery update
+
+New AI necklaces, rings, earrings, bangles and pendant photographs are integrated in the homepage and separate catalogue/custom-design inspiration sections. They are labelled illustrative and are not real product listings. Provenance: `assets/campaign/README.md`. This latest photo update is submitted from the working branch for PR review; it has not been merged or deployed.

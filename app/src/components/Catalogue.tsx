@@ -6,6 +6,7 @@ import {
   useRef,
   useState,
 } from "react";
+import { ConceptGallery } from "../features/site/ConceptArtwork";
 import { ProductImage } from "../features/products/ProductImage";
 import { useLocation } from "react-router-dom";
 import { ArrowUpRight, Search, Gem } from "lucide-react";
@@ -211,6 +212,7 @@ export function Catalogue() {
           ? "Every piece is subject to availability. Confirm weight, purity and certification in store."
           : ""}
       </p>
+      <ConceptGallery />
     </>
   );
 }

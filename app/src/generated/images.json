@@ -20,6 +20,132 @@
       }
     ]
   },
+  "assets/campaign/concept-bangles.jpg": {
+    "width": 1122,
+    "height": 1402,
+    "sources": [
+      {
+        "src": "assets/optimized/campaign-concept-bangles-480.webp",
+        "width": 480,
+        "bytes": 38976
+      },
+      {
+        "src": "assets/optimized/campaign-concept-bangles-960.webp",
+        "width": 960,
+        "bytes": 125588
+      },
+      {
+        "src": "assets/optimized/campaign-concept-bangles-1122.webp",
+        "width": 1122,
+        "bytes": 160126
+      }
+    ]
+  },
+  "assets/campaign/concept-diamond-ring.jpg": {
+    "width": 1122,
+    "height": 1402,
+    "sources": [
+      {
+        "src": "assets/optimized/campaign-concept-diamond-ring-480.webp",
+        "width": 480,
+        "bytes": 20180
+      },
+      {
+        "src": "assets/optimized/campaign-concept-diamond-ring-960.webp",
+        "width": 960,
+        "bytes": 60988
+      },
+      {
+        "src": "assets/optimized/campaign-concept-diamond-ring-1122.webp",
+        "width": 1122,
+        "bytes": 78588
+      }
+    ]
+  },
+  "assets/campaign/concept-earrings.jpg": {
+    "width": 1122,
+    "height": 1402,
+    "sources": [
+      {
+        "src": "assets/optimized/campaign-concept-earrings-480.webp",
+        "width": 480,
+        "bytes": 54850
+      },
+      {
+        "src": "assets/optimized/campaign-concept-earrings-960.webp",
+        "width": 960,
+        "bytes": 207260
+      },
+      {
+        "src": "assets/optimized/campaign-concept-earrings-1122.webp",
+        "width": 1122,
+        "bytes": 268928
+      }
+    ]
+  },
+  "assets/campaign/concept-gold-rings.jpg": {
+    "width": 1122,
+    "height": 1402,
+    "sources": [
+      {
+        "src": "assets/optimized/campaign-concept-gold-rings-480.webp",
+        "width": 480,
+        "bytes": 31734
+      },
+      {
+        "src": "assets/optimized/campaign-concept-gold-rings-960.webp",
+        "width": 960,
+        "bytes": 103942
+      },
+      {
+        "src": "assets/optimized/campaign-concept-gold-rings-1122.webp",
+        "width": 1122,
+        "bytes": 137328
+      }
+    ]
+  },
+  "assets/campaign/concept-necklace.jpg": {
+    "width": 1122,
+    "height": 1402,
+    "sources": [
+      {
+        "src": "assets/optimized/campaign-concept-necklace-480.webp",
+        "width": 480,
+        "bytes": 39514
+      },
+      {
+        "src": "assets/optimized/campaign-concept-necklace-960.webp",
+        "width": 960,
+        "bytes": 162542
+      },
+      {
+        "src": "assets/optimized/campaign-concept-necklace-1122.webp",
+        "width": 1122,
+        "bytes": 215844
+      }
+    ]
+  },
+  "assets/campaign/concept-silver-pendant.jpg": {
+    "width": 1122,
+    "height": 1402,
+    "sources": [
+      {
+        "src": "assets/optimized/campaign-concept-silver-pendant-480.webp",
+        "width": 480,
+        "bytes": 24678
+      },
+      {
+        "src": "assets/optimized/campaign-concept-silver-pendant-960.webp",
+        "width": 960,
+        "bytes": 90352
+      },
+      {
+        "src": "assets/optimized/campaign-concept-silver-pendant-1122.webp",
+        "width": 1122,
+        "bytes": 123172
+      }
+    ]
+  },
   "assets/royal-diamond.jpg": {
     "width": 1122,
     "height": 1402,

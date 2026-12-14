@@ -850,3 +850,64 @@ test("catalogue and dialog WhatsApp actions include exact product page links", a
     new URL((await link.getAttribute("href"))!).searchParams.get("text"),
   ).toContain("product.html?id=test-only-ring");
 });
+
+test("AI category photographs load responsively with visible concept labels and truthful enquiries", async ({
+  page,
+}) => {
+  await page.goto("index.html");
+  for (const panel of await page.locator(".eh-category").all()) {
+    const art = panel.locator(".concept-artwork");
+    await art.scrollIntoViewIfNeeded();
+    await expect(art.locator("figcaption")).toBeVisible();
+    await expect(art.locator("figcaption")).toHaveText(
+      "AI-generated concept artwork",
+    );
+    const img = art.locator("img");
+    await expect(img).toHaveAttribute(
+      "alt",
+      /Not an actual Super Jewellers product/,
+    );
+    await expect(img).toHaveAttribute("loading", "lazy");
+    await expect(img).toHaveAttribute("srcset", /\.webp/);
+    await expect
+      .poll(() =>
+        img.evaluate((node) => (node as HTMLImageElement).naturalWidth),
+      )
+      .toBeGreaterThan(0);
+    const href = await panel.locator("a").getAttribute("href");
+    expect(new URL(href!).searchParams.get("text")).toContain(
+      "not an actual product listing",
+    );
+  }
+  await expect(page.locator(".eh-custom .concept-artwork")).toHaveCount(1);
+  await expect(page.locator(".eh-real-products")).toHaveCount(0);
+});
+test("inspiration galleries never become fake product inventory or replace missing genuine photos", async ({
+  page,
+}) => {
+  await page.goto("catalog.html");
+  await expect(page.locator("#catalog-grid .product-card")).toHaveCount(0);
+  await expect(page.locator("#catalog-grid")).toContainText(
+    "being photographed",
+  );
+  await expect(page.locator(".concept-gallery")).toContainText("NOT INVENTORY");
+  await expect(page.locator(".concept-gallery .concept-artwork")).toHaveCount(
+    6,
+  );
+  await page.locator(".concept-gallery a").first().scrollIntoViewIfNeeded();
+  const href = await page
+    .locator(".concept-gallery a")
+    .first()
+    .getAttribute("href");
+  expect(new URL(href!).searchParams.get("text")).toContain(
+    "not an actual product listing",
+  );
+  await expect(
+    page.locator('.concept-gallery a[href*="product.html"]'),
+  ).toHaveCount(0);
+  await page.goto("custom.html");
+  await expect(
+    page.locator(".concept-gallery.is-compact .concept-artwork"),
+  ).toHaveCount(2);
+  await expect(page.locator("#enquiry-form")).toBeVisible();
+});
