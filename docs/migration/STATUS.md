@@ -1,5 +1,9 @@
 # Current implementation and release status
 
+## Latest photo update (current working branch)
+
+Six AI jewellery concept photographs now fill homepage categories/custom-design imagery, a separate catalogue inspiration section and a compact custom-enquiry gallery. Every photo is visibly labelled and never seeded into genuine products. The previous text-only category decision is superseded by the owner's explicit request for AI jewellery photographs. No colours/business facts were changed. Tests now total 36 unit + 36 Chromium E2E; asset provenance is `assets/campaign/README.md`. This photo update is submitted for PR review from `arena/c56ca98a-super-jewellers-web`; it has not been merged or deployed.
+
 ## Scope completed
 
 The owner asked to retain the current colours and authorized completing the entire site, push, PR creation and merge. This supersedes the previous homepage-only approval pause. All 14 original routes now share the chosen emerald/ivory/champagne system. Homepage colours were not changed again.
@@ -19,8 +23,8 @@ The owner asked to retain the current colours and authorized completing the enti
 | ESLint / Hook rules | Passed |
 | Unit / SSR tests | 36/36 passed |
 | Strict TypeScript / production build / prerender | Passed |
-| Build metadata/content/link assertions | 865 passed, plus asset/schema/sitemap/leak/budget checks |
-| Full Chromium suite | 34/34 passed |
+| Build metadata/content/link assertions | 882 passed, plus asset/schema/sitemap/leak/budget checks |
+| Full Chromium suite | 34/36 passed |
 | Automated WCAG checks | All 14 routes, desktop and mobile; product dialog and saved-draft state |
 | Original-file / backup integrity | Passed |
 | npm audit | Zero reported vulnerabilities |
@@ -28,7 +32,7 @@ The owner asked to retain the current colours and authorized completing the enti
 
 The assertion count is lower than the earlier 1,397/1,148 totals because redesigned shared navigation/footer creative copy is no longer forced to contain old slogans/labels. The verifier checks original main-page content (with the recorded delivery/privacy corrections), the explicit homepage factual contract and unchanged original metadata/assets. Nothing is hidden merely to satisfy old text assertions.
 
-Latest gzip estimates: application JS 121.70 KB; CSS 20.83 KB; optional scene 293.52 KB; separately lazy desktop effects 40.02 KB. Enforced budgets: JS <130,000 gzip bytes, CSS <26,000 gzip bytes and GLB <70,000 bytes. Optional Three/R3F chunk still emits Vite's size warning.
+Latest gzip estimates: application JS 123.20 KB; CSS 21.30 KB; optional scene 293.52 KB; separately lazy desktop effects 40.02 KB. Enforced budgets: JS <130,000 gzip bytes, CSS <26,000 gzip bytes and GLB <70,000 bytes. Optional Three/R3F chunk still emits Vite's size warning.
 
 ## Regression fixes during completion
 

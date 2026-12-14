@@ -1,5 +1,13 @@
 # Super Jewellers — Final Implementation Report
 
+## Latest update — AI jewellery photographs
+
+Six newly AI-generated jewellery photographs have been added for necklaces, gold-tone rings, a solitaire-style ring, jhumka earrings, bangles and a silver-tone pendant. They appear in the appropriate homepage category panels, homepage custom-design section, a clearly separate catalogue inspiration gallery and a compact custom-enquiry inspiration gallery. The palette and verified business information are unchanged. Every placement has a visible AI concept caption, truthful alt text and no fake price, code, product listing or availability claim. Genuine product photographs/missing-photo placeholders are untouched.
+
+New regressions verify image loading/srcsets/labels and separation from actual inventory. Full validation: 36 unit tests and **36 Chromium E2E tests** pass; 882 build assertions pass; lint, strict TypeScript/build, preservation, audit and diff checks pass. This latest update is on `arena/c56ca98a-super-jewellers-web`; **it is being submitted for PR review; it has not been merged or deployed**. Earlier PR/merge references below refer to the previous sitewide migration.
+
+Asset provenance and placements: `assets/campaign/README.md`.
+
 ## Current result
 
 The React migration and **sitewide emerald / ivory / champagne redesign are implemented**. The owner asked to keep the current colours, then explicitly authorized completing the remaining work, pushing the working branch, creating a PR and merging it. This supersedes the previous homepage-only approval pause. No further palette changes were made.
@@ -91,9 +99,9 @@ GSAP handles staggered headline position, restrained section/image/card reveals,
 - Demand rendering; pause offscreen/hidden; unmount on Close.
 - Lazy product dialog; memoized visible-product selection.
 - Responsive WebP derivatives, intrinsic dimensions and lower-page lazy loading; original JPEG fallback even for image failures before hydration.
-- Five source-image sets now include the new approved campaign; the four original image hashes/URLs remain preserved.
+- Eleven source-image sets now include the bridal campaign and six additional AI jewellery concepts; the four original image hashes/URLs remain preserved.
 
-Latest Vite gzip estimates: critical JS **121.70 KB**, shared CSS **20.83 KB**, optional 3D **293.52 KB**, desktop-only effects **40.02 KB**, quick view **1.26 KB**. CSS's enforced limit is now 26,000 gzip bytes to cover the complete site system alongside preserved source styling; JS remains <130,000 gzip bytes and GLB <70,000 bytes. The optional scene still emits a Vite size warning; it is not suppressed or presented as a Lighthouse score.
+Latest Vite gzip estimates: critical JS **123.20 KB**, shared CSS **21.30 KB**, optional 3D **293.52 KB**, desktop-only effects **40.02 KB**, quick view **1.26 KB**. CSS's enforced limit is now 26,000 gzip bytes to cover the complete site system alongside preserved source styling; JS remains <130,000 gzip bytes and GLB <70,000 bytes. The optional scene still emits a Vite size warning; it is not suppressed or presented as a Lighthouse score.
 
 ## SEO and GitHub Pages
 
@@ -111,8 +119,8 @@ CI uses Node 22, npm 11, lint, unit tests, build/prerender/output assertions, Ch
 | ESLint + Hook rules | Passed |
 | Unit / SSR regressions | **36 passed** |
 | Strict TypeScript + production generation/build/prerender | Passed |
-| Output metadata/content/link assertions | **865 passed**, plus structured-data/image/sitemap/budget/leak checks |
-| Full Chromium suite | **34 passed** |
+| Output metadata/content/link assertions | **882 passed**, plus structured-data/image/sitemap/budget/leak checks |
+| Full Chromium suite | **36 passed** |
 | Automated axe | No violations on all 14 original routes at desktop and mobile widths, plus product dialog and saved-draft state |
 | Original source / backup integrity | Passed |
 | npm audit | **0 reported vulnerabilities** |

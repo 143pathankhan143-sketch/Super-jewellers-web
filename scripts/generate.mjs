@@ -147,6 +147,8 @@ function jsx(node) {
     a = { ...node.attribs },
     id = a.id;
   const children = () => (node.children || []).map(jsx).join("");
+  if (page === "custom.html" && a.class === "form-notes")
+    return `<ul ${attrs(a, tag)}>${children()}</ul><ConceptGallery compact />`;
   if (tag === "main") {
     a.id = "main-content";
     a.tabindex = "-1";
@@ -279,7 +281,7 @@ for (const name of Object.keys(baseline.pages)) {
     `{ file:${JSON.stringify(name)}, bodyClass:${JSON.stringify(body.attribs.class || "")}, Component:${comp} }`,
   );
 }
-const imports = `import { EditorialHeader, EditorialFooter, ContactBar } from '../features/site/EditorialChrome';\nimport { PageGuidance } from '../features/site/CustomerGuidance';\nimport { PreservedImage } from '../components/PreservedImage';\nimport { HeaderShell, MenuToggle, Navigation, Year, BusinessLink, BusinessText } from '../components/Chrome';\nimport { Catalogue, ProductDetail, HomeProducts, Testimonials } from '../components/Catalogue';\nimport { BookingForm, ReservationPicker, ReferencePreview, VisitDate, VisitTime } from '../components/BookingForm';\nimport { HeroShowcase } from '../components/HeroShowcase';\n`;
+const imports = `import { ConceptGallery } from '../features/site/ConceptArtwork';\nimport { EditorialHeader, EditorialFooter, ContactBar } from '../features/site/EditorialChrome';\nimport { PageGuidance } from '../features/site/CustomerGuidance';\nimport { PreservedImage } from '../components/PreservedImage';\nimport { HeaderShell, MenuToggle, Navigation, Year, BusinessLink, BusinessText } from '../components/Chrome';\nimport { Catalogue, ProductDetail, HomeProducts, Testimonials } from '../components/Catalogue';\nimport { BookingForm, ReservationPicker, ReferencePreview, VisitDate, VisitTime } from '../components/BookingForm';\nimport { HeroShowcase } from '../components/HeroShowcase';\n`;
 writeFileSync(
   `${out}/Pages.tsx`,
   "// Generated from preserved original HTML by scripts/generate.mjs. Edit the generator or component slots.\n" +

@@ -26,29 +26,63 @@ import {
 } from "../../lib/store";
 import { PreservedImage } from "../../components/PreservedImage";
 import { HeroShowcase } from "../../components/HeroShowcase";
+import { ConceptArtwork, type ConceptKind } from "../site/ConceptArtwork";
 import { ProductImage } from "../products/ProductImage";
 
-const categories = [
-  { name: "Gold Jewellery", note: "22K · 24K", className: "gold" },
+const categories: {
+  name: string;
+  note: string;
+  className: string;
+  art: ConceptKind;
+}[] = [
+  {
+    name: "Gold Jewellery",
+    note: "22K · 24K",
+    art: "necklace",
+    className: "gold",
+  },
   {
     name: "Diamond Jewellery",
     note: "A CONVERSATION IN LIGHT",
+    art: "diamond",
     className: "diamond",
   },
   {
     name: "Bridal Jewellery",
     note: "FOR YOUR DEFINING MOMENTS",
+    art: "bridal",
     className: "bridal",
   },
   {
     name: "Silver Jewellery",
     note: "925 STERLING SILVER",
+    art: "silver",
     className: "silver",
   },
-  { name: "Rings", note: "THE FINISHING TOUCH", className: "rings" },
-  { name: "Earrings", note: "AN EXPRESSION OF YOU", className: "earrings" },
-  { name: "Necklaces", note: "CLOSE TO YOUR HEART", className: "necklaces" },
-  { name: "Bangles", note: "A PERSONAL STATEMENT", className: "bangles" },
+  {
+    name: "Rings",
+    note: "THE FINISHING TOUCH",
+    art: "rings",
+    className: "rings",
+  },
+  {
+    name: "Earrings",
+    note: "AN EXPRESSION OF YOU",
+    art: "earrings",
+    className: "earrings",
+  },
+  {
+    name: "Necklaces",
+    note: "CLOSE TO YOUR HEART",
+    art: "necklace",
+    className: "necklaces",
+  },
+  {
+    name: "Bangles",
+    note: "A PERSONAL STATEMENT",
+    art: "bangles",
+    className: "bangles",
+  },
 ];
 export function EditorialHome() {
   const { config: c, publicProducts } = useStore();
@@ -152,16 +186,22 @@ export function EditorialHome() {
                 data-reveal
               >
                 <span className="eh-category-number">0{i + 1}</span>
-                <span className="eh-category-motif" aria-hidden="true">
-                  {i === 0 ? "◯" : i === 2 ? "✧" : ""}
-                </span>
-                <div>
+                <ConceptArtwork
+                  kind={category.art}
+                  className="eh-category-art"
+                  sizes={
+                    i === 0
+                      ? "(max-width: 760px) 88vw, 50vw"
+                      : "(max-width: 760px) 88vw, 32vw"
+                  }
+                />
+                <div className="eh-category-body">
                   <p className="eh-kicker">{category.note}</p>
                   <h3>{category.name}</h3>
                   <External
                     className="eh-category-link"
                     href={waLink(
-                      `Hello Super Jewellers, I would like to enquire about ${category.name}. Please share current options, details and prices.`,
+                      `Hello Super Jewellers, I would like to enquire about ${category.name}. I understand the pictured design is AI-generated concept artwork, not an actual product listing. Please share genuine options, details and prices.`,
                       c,
                     )}
                   >
@@ -218,12 +258,11 @@ export function EditorialHome() {
           id="custom"
           aria-labelledby="custom-heading"
         >
-          <div className="eh-custom-art" aria-hidden="true">
-            <div className="eh-arch">
-              <span>SJ</span>
-              <small>A PERSONAL EXPRESSION</small>
-            </div>
-            <p>AN IDEA. A CONVERSATION. A CREATION.</p>
+          <div className="eh-custom-art eh-custom-concept">
+            <ConceptArtwork
+              kind="rings"
+              sizes="(max-width: 760px) 88vw, 40vw"
+            />
           </div>
           <div className="eh-custom-copy" data-reveal>
             <p className="eh-kicker">02 / THE CUSTOM ATELIER</p>
